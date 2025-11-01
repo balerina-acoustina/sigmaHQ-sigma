@@ -4164,3 +4164,17 @@ https://symantec-enterprise-blogs.security.com/threat-intelligence/harvester-new
 https://www.sans.org/blog/defending-against-scattered-spider-and-the-com-with-cybercrime-intelligence/
 https://www.spamhaus.org/reputation-statistics/cctlds/domains/
 https://web.archive.org/web/20230329170326/https://blog.menasec.net/2019/02/threat-hunting-21-procdump-or-taskmgr.html
+https://twitter.com/th3_protoCOL/status/1536788652889497600
+https://goodworkaround.com/2022/02/15/digging-into-azure-ad-certificate-based-authentication/
+https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.eventlog.clear
+https://www.threatdown.com/blog/clipboard-hijacker-tries-to-install-a-trojan/
+https://medium.com/r3d-buck3t/red-teaming-in-cloud-leverage-azure-frontdoor-cdn-for-c2-redirectors-79dd9ca98178
+https://learn.microsoft.com/en-us/troubleshoot/windows-client/installing-updates-features-roles/system-registry-no-backed-up-regback-folder
+https://docs.oracle.com/cd/E19683-01/816-4883/6mb2joatd/index.html
+https://learn.microsoft.com/en-us/windows/win32/setupapi/run-and-runonce-registry-keys
+https://app.any.run/tasks/ea944b89-69d8-49c8-ac1f-5c76ad300db2
+https://github.com/vari-sh/RedTeamGrimoire/tree/b5e7635d34db6e1f0398d8847e8f293186e947c5/HollowReaper
+https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-r2-and-2008/dd364427(v=ws.10)
+https://learn.microsoft.com/en-us/entra/architecture/security-operations-user-accounts#short-lived-accounts
+https://securelist.com/apt41-in-africa/116986/
+https://web.archive.org/web/20211001064856/https://github.com/snovvcrash/DInjector
